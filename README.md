@@ -95,7 +95,6 @@ All APIs have been tested using Postman.
 
 ## 🔮 Future Improvements
 
-* Blog / Legal Judgement Section
 * Email Notifications
 * Frontend (React)
 * Role-based dashboards
